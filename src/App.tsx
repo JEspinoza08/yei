@@ -887,7 +887,7 @@ function Contact() {
       ),
     ].join("\n");
     window.open(
-      "https://wa.me/51995772022?text=" + encodeURIComponent(message),
+      "https://wa.me/51980885409?text=" + encodeURIComponent(message),
       "_blank",
       "noopener,noreferrer",
     );
